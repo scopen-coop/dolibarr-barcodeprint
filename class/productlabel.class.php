@@ -498,10 +498,6 @@ class ProductLabel extends Product
 									$driver->drawCell(($width), 10, $record['textfooter'], false, false, 'L');
 								}
 							}
-							$driver->drawRect($leftMargin + 75, $topMargin + 45, 20, 20);
-							$driver->SetXY($leftMargin + 77, $topMargin + 47);
-							$driver->setFont('0', 8);
-							$driver->drawCell(16, 16, 'Vérifié', false, false, 'C');
 							$driver->setFont('0', 16);
 
 							$driver->SetXY($leftMargin, $topMargin + 80);
